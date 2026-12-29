@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: hello-world-talatoto
+Version: 0.1.0
+Summary: A tiny greeting package
+Author-email: Tala <2310307@std.aum.edu.jo>
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+
+\#hello world - my first git repo 
+
